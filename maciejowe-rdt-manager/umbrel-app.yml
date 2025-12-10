@@ -1,6 +1,6 @@
 manifestVersion: 1
-id: sparkles-hello-world
-name: Hello World
+id: maciejowe-rdt-manager
+name: RDT client
 tagline: Replace this tagline with your app's tagline
 icon: https://svgur.com/i/mvA.svg
 category: Development
@@ -15,9 +15,9 @@ description: >-
 developer: Umbrel
 website: https://umbrel.com
 submitter: Umbrel
-submission: https://github.com/getumbrel/umbrel-hello-world-app
-repo: https://github.com/getumbrel/umbrel-hello-world-app
-support: https://github.com/getumbrel/umbrel-hello-world-app/issues
+submission: https://github.com/rogerfar/rdt-client
+repo: https://github.com/rogerfar/rdt-client
+support: https://github.com/rogerfar/rdt-client/issues
 gallery:
   - https://i.imgur.com/yyVG0Jb.jpeg
   - https://i.imgur.com/yyVG0Jb.jpeg
